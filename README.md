@@ -28,14 +28,20 @@ A simple tool to fetch and display GitHub repositories for any username using **
 
 ```javascript
 headers: {
-  Authorization: `token YOUR_GITHUB_TOKEN`
+  Authorization: `token YOUR_GITHUB_TOKEN_HERE`
 }
-🎮 Demo
+```
+## 🎮 Demo
 Example screenshot:
-<img src="./assets/imgs/image.png" width="300" alt="Screenshot">
+
+<img src="https://raw.githubusercontent.com/bakror/GitHub-Repositories-Fetcher/refs/heads/main/imgs/image.png" width="300" alt="Screenshot">
+
+
+---
+
 
 ⚙️ How To Use
-Open index.html in your browser
+Open `index.html` in your browser
 
 Enter a GitHub username in the input field
 
@@ -43,7 +49,10 @@ Click Get Repos
 
 View repositories with name and visit link
 
-📂 Project Structure
+
+## 📂 Project Structure
+
+
 ```
 📁Project
 │-- index.html
